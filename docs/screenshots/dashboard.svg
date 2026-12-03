@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+<rect width="1440" height="900" fill="#e2eef2"/>
+<rect x="28" y="24" width="1384" height="72" rx="20" fill="#ffffff"/>
+<circle cx="60" cy="60" r="14" fill="#0e7490"/>
+<text x="86" y="66" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">Hearthpoint  ·  Business Communication</text>
+<text x="1380" y="66" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="600" text-anchor="end">Dublin</text>
+<rect x="28" y="116" width="430" height="250" rx="24" fill="#0e7490"/>
+<text x="52" y="160" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="600" text-anchor="start">Work in motion</text>
+<text x="52" y="214" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="40" font-weight="700" text-anchor="start">€82,788</text>
+<text x="52" y="260" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="500" text-anchor="start">EUR</text>
+<text x="52" y="320" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="500" text-anchor="start">VAT 23%</text>
+<rect x="474" y="116" width="450" height="250" rx="24" fill="#ffffff"/>
+<text x="498" y="156" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="650" text-anchor="start">This week</text>
+<rect x="498.0" y="226.28571428571428" width="43.25" height="103.71428571428571" rx="6" fill="#62a5b7"/>
+<rect x="549.25" y="275.0" width="43.25" height="55.0" rx="6" fill="#62a5b7"/>
+<rect x="600.5" y="216.85714285714286" width="43.25" height="113.14285714285714" rx="6" fill="#62a5b7"/>
+<rect x="651.75" y="265.57142857142856" width="43.25" height="64.42857142857143" rx="6" fill="#62a5b7"/>
+<rect x="703.0" y="207.42857142857144" width="43.25" height="122.57142857142857" rx="6" fill="#62a5b7"/>
+<rect x="754.25" y="256.1428571428571" width="43.25" height="73.85714285714286" rx="6" fill="#62a5b7"/>
+<rect x="805.5" y="198.0" width="43.25" height="132.0" rx="6" fill="#62a5b7"/>
+<rect x="856.75" y="246.71428571428572" width="43.25" height="83.28571428571428" rx="6" fill="#0e7490"/>
+<rect x="940" y="116" width="472" height="250" rx="24" fill="#ffffff"/>
+<text x="964" y="156" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="600" text-anchor="start">Open files</text>
+<text x="964" y="210" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="48" font-weight="700" text-anchor="start">16</text>
+<text x="964" y="260" fill="#0e7490" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="650" text-anchor="start">Open</text>
+<text x="964" y="300" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="500" text-anchor="start">19 on shift in Dublin</text>
+<rect x="28" y="386" width="700" height="486" rx="24" fill="#ffffff"/>
+<text x="52" y="422" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="650" text-anchor="start">Job title</text>
+<rect x="52" y="450" width="652" height="44" rx="10" fill="#ffffff"/>
+<circle cx="74" cy="472" r="8" fill="#0e7490"/>
+<text x="94" y="470" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="start">Elena Moreau</text>
+<text x="94" y="486" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="11" font-weight="500" text-anchor="start">Open · Dublin</text>
+<text x="686" y="477" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="end">€3,386</text>
+<rect x="52" y="502" width="652" height="44" rx="10" fill="#f5f7fb"/>
+<circle cx="74" cy="524" r="8" fill="#bcd8e0"/>
+<text x="94" y="522" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="start">Jonas Costa</text>
+<text x="94" y="538" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="11" font-weight="500" text-anchor="start">Due · Dublin</text>
+<text x="686" y="529" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="end">€3,410</text>
+<rect x="52" y="554" width="652" height="44" rx="10" fill="#ffffff"/>
+<circle cx="74" cy="576" r="8" fill="#bcd8e0"/>
+<text x="94" y="574" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="start">Ines Moreau</text>
+<text x="94" y="590" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="11" font-weight="500" text-anchor="start">Done · Dublin</text>
+<text x="686" y="581" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="end">€3,434</text>
+<rect x="52" y="606" width="652" height="44" rx="10" fill="#f5f7fb"/>
+<circle cx="74" cy="628" r="8" fill="#bcd8e0"/>
+<text x="94" y="626" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="start">Hugo Costa</text>
+<text x="94" y="642" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="11" font-weight="500" text-anchor="start">Held · Dublin</text>
+<text x="686" y="633" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="end">€3,458</text>
+<rect x="744" y="386" width="668" height="230" rx="24" fill="#ffffff"/>
+<text x="768" y="424" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Books on this desk</text>
+<rect x="1040" y="456" width="98" height="8" rx="4" fill="#0e7490"/>
+<text x="768" y="468" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="600" text-anchor="start">Job title</text>
+<rect x="1040" y="478" width="252" height="8" rx="4" fill="#bcd8e0"/>
+<text x="768" y="490" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="600" text-anchor="start">Account</text>
+<rect x="1040" y="500" width="182" height="8" rx="4" fill="#bcd8e0"/>
+<text x="768" y="512" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="600" text-anchor="start">Money record</text>
+<rect x="1040" y="522" width="112" height="8" rx="4" fill="#bcd8e0"/>
+<text x="768" y="534" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="600" text-anchor="start">Person</text>
+<rect x="1040" y="544" width="266" height="8" rx="4" fill="#bcd8e0"/>
+<text x="768" y="556" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="600" text-anchor="start">Supplier</text>
+<rect x="1040" y="566" width="196" height="8" rx="4" fill="#bcd8e0"/>
+<text x="768" y="578" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="600" text-anchor="start">Entry</text>
+<rect x="744" y="632" width="668" height="240" rx="24" fill="#0b3b4e"/>
+<text x="768" y="676" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="650" text-anchor="start">Money record</text>
+<text x="768" y="720" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="600" text-anchor="start">Clara Moreau</text>
+<text x="1360" y="720" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="700" text-anchor="end">€3,408</text>
+<text x="768" y="752" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="600" text-anchor="start">Soren Costa</text>
+<text x="1360" y="752" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="700" text-anchor="end">€3,432</text>
+<text x="768" y="784" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="600" text-anchor="start">Petra Moreau</text>
+<text x="1360" y="784" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="700" text-anchor="end">€3,456</text>
+<text x="768" y="816" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="600" text-anchor="start">Nolan Costa</text>
+<text x="1360" y="816" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="700" text-anchor="end">€3,480</text>
+</svg>
